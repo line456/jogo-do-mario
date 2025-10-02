@@ -1,0 +1,12 @@
+body{
+    background-image: url('mapa-de-aventura-jogo-pixel-vetor-verde-da-natureza-paisagem-jogos-em-árvores-verdes-e-arbustos-céu-nublado-subterrâneo-gramado-156449576.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;  
+    position: relative;
+}
+.personagem{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 710px;
+}
